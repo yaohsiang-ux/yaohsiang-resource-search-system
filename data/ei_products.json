@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-09（LTCAT 平台自動同步）",
+ "updated": "2026-11-16（LTCAT 平台自動同步）",
  "source": "https://ltcat.mohw.gov.tw/Public/Products",
- "count": 25,
+ "count": 27,
  "items": [
   {
    "name": "智能輔助站立步態訓練器",
@@ -79,7 +79,7 @@
   },
   {
    "name": "iCue智慧照護幫手+生理量測組",
-   "model": "SM_N01+iCue_Hah",
+   "model": "SM_N01/iCue_Hah",
    "vendor": "維思感創",
    "codes": [
     "EI04",
@@ -175,6 +175,24 @@
    "codes": [
     "EI05"
    ]
+  },
+  {
+   "name": "Tack GPS Plus 追蹤守護器",
+   "model": "Tack GPS Plus",
+   "vendor": "太白",
+   "codes": [
+    "EI05"
+   ],
+   "price": 3798
+  },
+  {
+   "name": "iSeat 智慧坐壓感測墊",
+   "model": "IST",
+   "vendor": "康揚",
+   "codes": [
+    "EI05"
+   ],
+   "price": 6980
   },
   {
    "name": "伊鍵通-Ai+高齡智慧守護系統服務",
