@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16（LTCAT 平台自動同步）",
+ "updated": "2026-11-23（LTCAT 平台自動同步）",
  "source": "https://ltcat.mohw.gov.tw/Public/Products",
  "count": 27,
  "items": [
@@ -11,11 +11,11 @@
     "EI01",
     "EI02"
    ],
-   "price": 152000
+   "price": 170000
   },
   {
-   "name": "HipBO－輕量型動力髖關節機器人輔具",
-   "model": "HB-PR-02",
+   "name": "HipBO一智行寶下肢肢體裝具(未滅菌)",
+   "model": "HB-PR-01",
    "vendor": "福寶科技",
    "codes": [
     "EI02"
@@ -38,7 +38,7 @@
    "codes": [
     "EI02"
    ],
-   "price": 115000
+   "price": 128000
   },
   {
    "name": "AIoT全自動排泄處理機",
@@ -88,7 +88,7 @@
   },
   {
    "name": "智慧光纖照護薄墊",
-   "model": "USC-003B-10",
+   "model": "HIME-001-E",
    "vendor": "滙嘉健康生活科技",
    "codes": [
     "EI04",
