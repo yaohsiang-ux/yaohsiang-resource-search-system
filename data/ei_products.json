@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-23（LTCAT 平台自動同步）",
+ "updated": "2026-11-30（LTCAT 平台自動同步）",
  "source": "https://ltcat.mohw.gov.tw/Public/Products",
- "count": 27,
+ "count": 28,
  "items": [
   {
    "name": "智能輔助站立步態訓練器",
@@ -14,7 +14,7 @@
    "price": 170000
   },
   {
-   "name": "HipBO一智行寶下肢肢體裝具(未滅菌)",
+   "name": "HipBO－智行寶下肢肢體裝具(未滅菌)",
    "model": "HB-PR-01",
    "vendor": "福寶科技",
    "codes": [
@@ -146,6 +146,14 @@
   {
    "name": "50家智慧看視+生理量測",
    "model": "50homeC",
+   "vendor": "立遠生醫",
+   "codes": [
+    "EI05"
+   ]
+  },
+  {
+   "name": "50家智慧看視+臥床偵測",
+   "model": "50homeB",
    "vendor": "立遠生醫",
    "codes": [
     "EI05"
