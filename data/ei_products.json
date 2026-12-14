@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07（LTCAT 平台自動同步）",
+ "updated": "2026-12-14（LTCAT 平台自動同步）",
  "source": "https://ltcat.mohw.gov.tw/Public/Products",
- "count": 39,
+ "count": 40,
  "items": [
   {
    "name": "FREE Walk自立行外骨骼輔助機器人",
@@ -22,7 +22,7 @@
    "price": 98000
   },
   {
-   "name": "Let's Go-6 智慧助行器",
+   "name": "Let's Go智慧助行器",
    "model": "Let's Go-6",
    "vendor": "強生醫療儀器",
    "codes": [
@@ -47,6 +47,15 @@
     "EI02"
    ],
    "price": 180000
+  },
+  {
+   "name": "智世代變形電動車 銀翼BSG - 專業版",
+   "model": "Go PW/BestShape Go",
+   "vendor": "緯創醫學科技",
+   "codes": [
+    "EI02"
+   ],
+   "price": 262500
   },
   {
    "name": "智能步態訓練器",
@@ -255,7 +264,7 @@
    "codes": [
     "EI05"
    ],
-   "price": 4388
+   "price": 4380
   },
   {
    "name": "AI智慧定位鞋墊",

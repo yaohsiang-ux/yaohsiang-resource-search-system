@@ -1,7 +1,7 @@
 {
  "aunit_pdf": {
   "hash": "857a71bbc1283933c4f350e8f6050258d073412877a0c7a47d5889bf391dacd1",
-  "checked": "2026-12-07"
+  "checked": "2026-12-14"
  },
  "dosw_subsidy": {
   "hash": "9abe836438a12e08cca54a7938b27b2537ee0c66b353f0bf7becdd6994435e91",
@@ -9,7 +9,7 @@
  },
  "dosw_vendors": {
   "hash": "8d6bbcc638c27be2c48ff8167ea00bd17df553910be6071e002766faa9a883cd",
-  "checked": "2026-12-07"
+  "checked": "2026-12-14"
  },
  "dementia_roster": {
   "hash": "83ce1b370b73a4fb285e2e08c80ffa9708fc817c74f413f69f85aa4aa6dc6d27",
@@ -17,7 +17,7 @@
  },
  "ltc_law": {
   "hash": "53ac45fbda9e8a0b48900a877c624681296330d53992379e1a771aa6f04883a1",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "detail": "修正日期 民國114年06月19日"
  },
  "ei_products": {
